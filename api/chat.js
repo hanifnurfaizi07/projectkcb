@@ -11,7 +11,7 @@ module.exports = async (req, res) => {
         parts.push({ inline_data: { mime_type: "image/jpeg", data: gambar } });
     }
     try {
-        const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent", {
+        const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
